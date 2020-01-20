@@ -55,14 +55,16 @@ Also called; `targetEnvironment`
 
 **Base URI**
 
-```bash
-MOMO_API_BASE_URI="https://ericssonbasicapi1.azure-api.net/"
+```diff
+- MOMO_API_BASE_URI="https://ericssonbasicapi1.azure-api.net/"
++ MOMO_API_BASE_URI="https://ericssonbasicapi1.azure-api.net/"
 ```
 
 **Currency**
 
-```bash
-MOMO_CURRENCY="UGX"
+```diff
+- MOMO_CURRENCY="EUR"
++ MOMO_CURRENCY="UGX"
 ```
 
 ## Comparison
@@ -76,20 +78,20 @@ MOMO_CURRENCY="UGX"
 
 ## Note:
 
+- MSISDN (Phone number format)
+
+  The right phone number is strictly numeric, preceded by the country code. For example, this: `+256 772 485 678` would be `256772485678`.
+
 - Country
   
-  The above example is for MTN Uganda, the environment and currency will change per country.
+  This wiki is for MTN Uganda, the `environment` and `currency` will change per country.
 
 - Product
 
   Examples are for `collection` but they apply to other products (disbursement and remittance) too. 
 
-  Be sure to replace the product name to match the desired product eg; the client ID for disbursement would be set using `MOMO_DISBURSEMENT_ID`.
-
-- MSISDN
-
-  The right phone number is strictly numeric, preceded by the country code. For example, this: `+256 772 485 678` would be `256772485678`.
+  Be sure to replace the product name to match the product you subscribed to eg; the client ID for disbursement would be set using `MOMO_DISBURSEMENT_ID`.
 
 - Callback URI
 
-  This is not a ~~redirect URI~~; as in, it will MTN MoMo API won't redirect a request to this URI. Instead, they use it to notify a transaction once completed.
+  This is not a ~~redirect URI~~. MTN MoMo API won't redirect a request to this URI. Instead, they use it to notify a transaction once completed.
