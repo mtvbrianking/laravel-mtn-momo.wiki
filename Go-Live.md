@@ -76,6 +76,7 @@ MOMO_CURRENCY="UGX"
 ## Note:
 
 - Country
+  
   The above example is for MTN Uganda, the environment and currency will change per country.
 
 - Product
