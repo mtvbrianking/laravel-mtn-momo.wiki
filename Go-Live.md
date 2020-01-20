@@ -60,6 +60,8 @@ Also called; `targetEnvironment`
 + MOMO_API_BASE_URI="https://ericssonbasicapi1.azure-api.net/"
 ```
 
+\* Must end with a trailing forward slash.
+
 **Currency**
 
 ```diff
