@@ -2,7 +2,7 @@
 
 First, submit you KYC forms to MTN 
 
- ![MTN MOMO Go Live KYC](C:\Users\Admin\Pictures\mtn momo go live kyc.png)
+ ![MTN MOMO Go Live KYC](https://i.imgur.com/sKBwLBM.png)
 
 # Client Application.
 
