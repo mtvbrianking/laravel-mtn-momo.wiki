@@ -1,40 +1,71 @@
 # Prerequisites
 
-First, submit you KYC forms to MTN 
+First, submit you KYC forms to MTN [here](https://momodeveloper.mtn.com/go-live)
 
- ![MTN MOMO Go Live KYC](https://i.imgur.com/sKBwLBM.png)
+![MTN MOMO Go Live KYC](https://i.imgur.com/sKBwLBM.png)
 
 # Client Application.
 
-In the live environment, you have access to the [MTN MOMO API portal](https://mobilemoneyreadonly.mtn.co.ug) from which you can create your client credentials.
+In production, client application credentials are managed through the [partner portal](https://mobilemoneyreadonly.mtn.co.ug/partner).
 
-1. Client APP ID
+![MTN MOMO Partner Portal](https://imgur.com/8xx1MHG.png)
+
+**Client APP ID**
 
 Also called; `API User ID`, `appUser`, `X-Reference-Id`
 
-2. Client APP Secret
+```bash
+MOMO_COLLECTION_ID="..."
+```
+
+**Client APP Secret**
 
 Also called; `apiKey`
 
-3. Product Key
+```bash
+MOMO_COLLECTION_SECRET="..."
+```
+
+**Product Key**
 
 Also called; `Subscription Key`
 
-4. Callback URI
+```bash
+MOMO_COLLECTION_SUBSCRIPTION_KEY="..."
+```
+
+**Callback URI**
 
 Also called; `providerCallbackHost`
 
-5. Environment
-
-Also called; `targetEnvironment`
+```bash
+MOMO_COLLECTION_REDIRECT_URI="..."
+```
 
 **Environment**
 
+Also called; `targetEnvironment`
+
+```bash
+MOMO_ENVIRONMENT="..."
+```
+
 **Base URI**
+
+```bash
+MOMO_API_BASE_URI="..."
+```
 
 **Currency**
 
+```bash
+MOMO_CURRENCY="..."
+```
+
+## Note:
+
 **MSISDN**
 
-# Documentation
+Format: Country code without `+`
 
+# Documentation
