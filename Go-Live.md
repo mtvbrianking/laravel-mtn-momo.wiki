@@ -86,9 +86,7 @@ MOMO_CURRENCY="UGX"
 
 - MSISDN
 
-  The format of the destination address is the country code including the mobile phone number without any spaces, the plus character or any other non-numerical characters. 
-
-  For example, the format for this phone number: `+256 772 485 678` would be `256772485678`.
+  The right phone number is strictly numeric, preceded by the country code. For example, this: `+256 772 485 678` would be `256772485678`.
 
 - Callback URI
 
