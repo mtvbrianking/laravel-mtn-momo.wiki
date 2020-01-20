@@ -48,8 +48,9 @@ MOMO_COLLECTION_REDIRECT_URI="..."
 
 Also called; `targetEnvironment`
 
-```bash
-MOMO_ENVIRONMENT="mtnuganda"
+```diff
+- MOMO_ENVIRONMENT="sandbox"
++ MOMO_ENVIRONMENT="mtnuganda"
 ```
 
 **Base URI**
