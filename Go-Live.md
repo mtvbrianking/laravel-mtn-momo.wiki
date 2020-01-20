@@ -56,7 +56,7 @@ Also called; `targetEnvironment`
 **Base URI**
 
 ```diff
-- MOMO_API_BASE_URI="https://ericssonbasicapi1.azure-api.net/"
+- MOMO_API_BASE_URI="https://sandbox.momodeveloper.mtn.com/"
 + MOMO_API_BASE_URI="https://ericssonbasicapi1.azure-api.net/"
 ```
 
