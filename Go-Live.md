@@ -73,10 +73,11 @@ Also called; `targetEnvironment`
 
 | Setting       | Sandbox                                         | Live                                      |
 | ------------- | ----------------------------------------------- | ----------------------------------------- |
-| Base URI      | https://sandbox.momodeveloper.mtn.com/          | https://ericssonbasicapi1.azure-api.net/  |
+| Base URI      | https://sandbox.momodeveloper.mtn.com/          | https://proxy.momoapi.mtn.com/            |
 | Environment   | `sandbox`                                       | `mtnuganda`                               |
 | Currency      | `EUR`                                           | `UGX`                                     |
 | Documentation | https://momodeveloper.mtn.com/api-documentation | https://momoapi.mtn.com/api-documentation |
+| Services      | https://momodeveloper.mtn.com/docs/services     | https://momoapi.mtn.com/docs/services     |
 
 ## Note:
 
