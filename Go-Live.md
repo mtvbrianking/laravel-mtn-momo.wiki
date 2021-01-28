@@ -39,7 +39,7 @@ MOMO_COLLECTION_SUBSCRIPTION_KEY="..."
 Also called; `providerCallbackHost`
 
 ```bash
-MOMO_COLLECTION_REDIRECT_URI="..."
+MOMO_COLLECTION_CALLBACK_URI="..."
 ```
 
 ## Other credentials
