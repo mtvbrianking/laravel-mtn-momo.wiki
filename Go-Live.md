@@ -56,7 +56,7 @@ Also called; `targetEnvironment`
 **Base URI**
 
 ```diff
-- MOMO_API_BASE_URI="https://sandbox.momodeveloper.mtn.com/"
+- MOMO_API_BASE_URI="https://ericssonbasicapi2.azure-api.net/"
 + MOMO_API_BASE_URI="https://ericssonbasicapi1.azure-api.net/"
 ```
 
@@ -73,7 +73,7 @@ Also called; `targetEnvironment`
 
 | Setting       | Sandbox                                         | Live                                                         |
 | ------------- | ----------------------------------------------- | ------------------------------------------------------------ |
-| Base URI      | https://sandbox.momodeveloper.mtn.com/          | https://proxy.momoapi.mtn.com/<br />https://ericssonbasicapi1.azure-api.net/ |
+| Base URI      | https://ericssonbasicapi2.azure-api.net/        | https://ericssonbasicapi1.azure-api.net/<br/> |
 | Environment   | `sandbox`                                       | `mtnuganda`                                                  |
 | Currency      | `EUR`                                           | `UGX`                                                        |
 | Documentation | https://momodeveloper.mtn.com/api-documentation | https://momoapi.mtn.com/api-documentation                    |
